@@ -62,6 +62,7 @@ Building a real estate app requires robust data. Here are the best APIs for retr
 * [Zornade MCP](https://mcp.zornade.com) - Italian cadastral, geospatial and real-estate data (geocoding, parcel profiles, risk, solar, valuations) as MCP tools for AI assistants. Free API key, open source (MIT).
 
 ### 📊 Open Datasets & Research
+* [Japan MLIT Real Estate Information Library](https://www.reinfolib.mlit.go.jp/) - Official Japanese property transaction-survey and REINS completed-sale price data, plus public land-price information. Price datasets offer CSV downloads; API access requires an approved key. Keep the two price series separate and check dataset-specific reuse terms.
 * [Resimanor South Korea Stress DSR Housing Finance Data](https://resimanor.com/housing-finance-dsr-data/) - Open CC BY 4.0 dataset with reproducible South Korean mortgage-limit scenarios under 2026 stress DSR rules, available in CSV/JSON with methodology and DOI archive.
 For data scientists looking to train machine learning models or analyze macro-economic housing trends.
 
